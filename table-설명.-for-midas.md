@@ -68,7 +68,7 @@
 해열제 복용 기록하는 테이블입니다.  
 * Aid + baby_id : 아이들 구분하는 키 입니다. baby테이블에서 조회가능
 * kind : 해열제 계열을 나타냅니다.
-![설명 테이블](http://imgur.com/tEd5SKW)
+![설명 테이블](http://i.imgur.com/tEd5SKW.jpg)
   
 ## report 테이블
 기간을 설정해서 생성된 한장의 종합레포트를 저장하는 테이블입니다.  
